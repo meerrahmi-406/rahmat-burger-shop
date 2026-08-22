@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahmat Burger Shop | Washbood, Panjgur</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #111;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff4d00, #ff9900);
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #111;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.75)),
+        url("https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      color: #ff9d00;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 22px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ff4d00;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px;
+    }
+
+    .btn:hover {
+      background: #ff9900;
+      color: #111;
+    }
+
+    section {
+      padding: 70px 8%;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 40px;
+      color: #ff9900;
+      margin-bottom: 40px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #222;
+      padding: 20px;
+      border-radius: 15px;
+      transition: .3s;
+      border: 1px solid #333;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #ff6600;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .card h3 {
+      margin: 15px 0 8px;
+      font-size: 23px;
+    }
+
+    .price {
+      color: #ff9900;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .about {
+      background: #1a1a1a;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.8;
+      font-size: 18px;
+      color: #ddd;
+    }
+
+    .contact-box {
+      max-width: 600px;
+      margin: auto;
+      background: #222;
+      padding: 35px;
+      border-radius: 20px;
+    }
+
+    .contact-box p {
+      margin: 15px 0;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #050505;
+      text-align: center;
+      padding: 25px;
+      color: #aaa;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">🍔 Rahmat Burger Shop</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+
+  <section class="hero" id="home">
+    <div>
+      <h1>Rahmat Burger Shop</h1>
+
+      <p>Fresh • Delicious • Affordable</p>
+
+      <p>📍 Washbood, Panjgur</p>
+
+      <a href="#menu" class="btn">View Menu</a>
+      <a href="#contact" class="btn">Order Now</a>
+    </div>
+  </section>
+
+
+  <section id="menu">
+    <h2>🍔 Our Menu</h2>
+
+    <div class="menu">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80">
+        <h3>Chicken Burger</h3>
+        <p>Juicy chicken burger with fresh salad and special sauce.</p>
+        <div class="price">Rs. 250</div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=700&q=80">
+        <h3>Zinger Burger</h3>
+        <p>Crispy zinger chicken with cheese and special sauce.</p>
+        <div class="price">Rs. 350</div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=700&q=80">
+        <h3>Beef Burger</h3>
+        <p>Delicious beef patty with cheese and fresh vegetables.</p>
+        <div class="price">Rs. 400</div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80">
+        <h3>Special Burger</h3>
+        <p>Our signature burger made specially for burger lovers.</p>
+        <div class="price">Rs. 450</div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80">
+        <h3>French Fries</h3>
+        <p>Crispy golden fries served hot and fresh.</p>
+        <div class="price">Rs. 150</div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581006852262-e4307cf6283a?auto=format&fit=crop&w=700&q=80">
+        <h3>Cold Drink</h3>
+        <p>Chilled soft drink to complete your meal.</p>
+        <div class="price">Rs. 100</div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+
+    <p>
+      Welcome to <strong>Rahmat Burger Shop</strong>!
+      We serve fresh, tasty and affordable burgers in
+      <strong>Washbood, Panjgur</strong>.
+      Our goal is to give every customer a delicious meal
+      and a great experience.
+    </p>
+  </section>
+
+
+  <section id="contact">
+    <h2>📞 Contact Us</h2>
+
+    <div class="contact-box">
+
+      <p>🍔 <strong>Rahmat Burger Shop</strong></p>
+
+      <p>📍 Washbood, Panjgur, Balochistan</p>
+
+      <p>📱 Phone: <strong>03323961145</strong></p>
+
+      <p>🕐 Open Daily: 12:00 PM – 11:00 PM</p>
+
+      <a href="tel:03323961145" class="btn">
+        Call Now
+      </a>
+
+    </div>
+  </section>
+
+
+  <footer>
+    © 2026 Rahmat Burger Shop — Washbood, Panjgur
+    <br>
+    Made with ❤️ for Burger Lovers
+  </footer>
+
+</body>
+</html>
